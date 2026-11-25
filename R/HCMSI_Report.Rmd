@@ -2,7 +2,7 @@
 title: "SOURCES OF HUMAN-RELATED INJURY AND MORTALITY FOR U.S. PACIFIC WEST COAST MARINE MAMMAL STOCK ASSESSMENTS, 2020–2024"
 date: "`r format(Sys.time(), '%d %B, %Y')`"
 output: word_document
-toc: yes
+toc: no
 ---
 
 ```{r echo=FALSE, message=FALSE, warning=FALSE, hide.results=TRUE}
@@ -17,24 +17,36 @@ library(officer)
 library(dplyr)
 ```
 
-Jeffrey Moore^1^, James V. Carretta^1,+^, Justin Greenman^2^, Kristin Wilkinson^3^, Lauren Saez^4^, Dan Lawson^3^, Justin Viezbicke^2^, and K. Alexandra Curtis^1^
+::: {custom-style="Author"}
+Jeffrey Moore^1^, James V. Carretta^1,+^, Justin Greenman^2^, Kristin Wilkinson^3^, Lauren Saez^4^, Dan Lawson^3^, Justin Viezbicke^2^, and K. Alexandra Curtis^1^  
 
-^1^ NOAA Southwest Fisheries Science Center
-Marine Mammal and Sea Turtle Division
-La Jolla, CA 92037
+&nbsp;
 
-^2^ NOAA West Coast Regional Office
-Protected Resources Division
-Long Beach, CA 90802
+^1^ NOAA Southwest Fisheries Science Center  
+Marine Mammal and Sea Turtle Division  
+La Jolla, CA 92037 
 
-^3^ NOAA West Coast Regional Office
-Protected Resources Division
-Seattle, WA 98115
+&nbsp;
 
-^4^ Ocean Associates, Inc., under contract with West Coast Regional Office
-Long Beach, CA 90802
+^2^ NOAA West Coast Regional Office  
+Protected Resources Division  
+Long Beach, CA 90802  
+
+&nbsp;
+
+^3^ NOAA West Coast Regional Office  
+Protected Resources Division  
+Seattle, WA 98115  
+
+&nbsp;
+
+^4^ Ocean Associates, Inc., under contract with West Coast Regional Office  
+Long Beach, CA 90802  
+
+&nbsp;
 
 ^+^ Retired
+:::
 
 \newpage
 
